@@ -11,9 +11,9 @@ Image publication is separate from PR validation. This workflow is started delib
 **Release pause active:** The commands below are a future release procedure,
 not authorization to publish. Dispatch requires separate owner approval to
 lift the pause and publish under the new repository identity. The workflow
-now derives `ghcr.io/roger-oliveira86/platform-reliability-lab` from the
+now derives `ghcr.io/platform-notes/platform-reliability-lab` from the
 repository name; publication and access for that path remain unverified.
-Existing historical images stay under `ghcr.io/roger-oliveira86/sre-reliability-lab`.
+Existing historical images stay under `ghcr.io/platform-notes/sre-reliability-lab`.
 
 1. Review the PR, check the required `checks` job and squash-merge into protected `main`.
 2. Run `gh workflow run publish-ghcr.yml --repo platform-notes/platform-reliability-lab --ref main`.

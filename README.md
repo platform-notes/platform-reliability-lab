@@ -147,7 +147,7 @@ rollout, runtime security, or availability.
 
 **Historical verified publication — November 7, 2026**
 
-`ghcr.io/roger-oliveira86/sre-reliability-lab@sha256:4b6013f5ac28b109fbcba868dec2239786c13ce2bfa4f00d20d3bc29d5a60517`
+`ghcr.io/platform-notes/sre-reliability-lab@sha256:4b6013f5ac28b109fbcba868dec2239786c13ce2bfa4f00d20d3bc29d5a60517`
 
 The recorded HIGH/CRITICAL scan for that publication reported zero findings.
 That dated result is historical evidence. Current image findings and package
