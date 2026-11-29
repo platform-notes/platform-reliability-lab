@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI agents (Claude Code, Codex, etc.) working in this repository.
+Instructions for AI agents working in this repository.
 
 ## Scope
 
